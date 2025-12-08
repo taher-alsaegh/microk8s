@@ -1,0 +1,9 @@
+microk8s.pub
+microk8s*
+terraform.tfstate.backup
+terraform.tfstate
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform/
+terraform/.terraform/
